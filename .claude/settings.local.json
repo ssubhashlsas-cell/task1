@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bc)",
+      "Bash(open index.html)"
+    ]
+  }
+}

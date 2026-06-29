@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ElevateLabs — a clean, fully responsive landing page built with pure HTML5 and CSS3." />
+  <title>ElevateLabs — Build Better, Faster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ============ Sticky Header + Mobile Hamburger Nav ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="ElevateLabs home">
+        <span class="logo-mark" aria-hidden="true">▲</span>
+        Elevate<span class="logo-accent">Labs</span>
+      </a>
+
+      <!-- Checkbox hack: pure-CSS toggle, no JavaScript -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-burger" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#cta" class="nav-cta">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ Hero ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Web Development Internship · Task 1</p>
+        <h1>Build better products,<br />ship them faster.</h1>
+        <p class="hero-sub">
+          A clean, fully responsive landing page crafted with modern layout
+          techniques — pure HTML5 and CSS3, no frameworks, no libraries.
+        </p>
+        <div class="hero-actions">
+          <a href="#cta" class="btn btn-primary">Get Started</a>
+          <a href="#features" class="btn btn-ghost">Explore Features</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Features (CSS Grid: 3-col → 1-col) ============ -->
+    <section id="features" class="features">
+      <div class="container">
+        <header class="section-head">
+          <h2>Everything you need to launch</h2>
+          <p>Thoughtful defaults and modern techniques, baked right in.</p>
+        </header>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <h3>Fast &amp; Lightweight</h3>
+            <p>Zero dependencies means pages load instantly and stay snappy on any connection.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">📱</div>
+            <h3>Fully Responsive</h3>
+            <p>Fluid layouts and media queries adapt seamlessly from desktop to mobile.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🎨</div>
+            <h3>Easy Theming</h3>
+            <p>CSS custom properties let you restyle the entire palette from one place.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">♿</div>
+            <h3>Accessible</h3>
+            <p>Semantic HTML and reduced-motion support keep the experience inclusive.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🧩</div>
+            <h3>Grid &amp; Flexbox</h3>
+            <p>Two-dimensional grids and one-dimensional flex layouts working in harmony.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🔧</div>
+            <h3>Maintainable</h3>
+            <p>Clean, well-commented code that's a pleasure to read and extend.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ About (Flexbox layout) ============ -->
+    <section id="about" class="about">
+      <div class="container about-inner">
+        <div class="about-media" aria-hidden="true">
+          <div class="about-art">
+            <span>&lt;/&gt;</span>
+          </div>
+        </div>
+        <div class="about-copy">
+          <h2>Crafted with care, by hand</h2>
+          <p>
+            This page was built from scratch to demonstrate modern, responsive
+            design principles — semantic markup, a flexible box model, and a
+            mobile-first mindset.
+          </p>
+          <ul class="about-list">
+            <li>HTML5 semantic structure</li>
+            <li>CSS Grid &amp; Flexbox layouts</li>
+            <li>Media queries for tablet &amp; mobile</li>
+            <li>Theming via CSS variables</li>
+          </ul>
+          <a href="#cta" class="btn btn-primary">Start Building</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Call To Action ============ -->
+    <section id="cta" class="cta">
+      <div class="container cta-inner">
+        <h2>Ready to elevate your next project?</h2>
+        <p>Open <code>index.html</code> in your browser and make it yours.</p>
+        <a href="#home" class="btn btn-light">Get Started Today</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer + Social Icon Links ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-mark" aria-hidden="true">▲</span>
+          Elevate<span class="logo-accent">Labs</span>
+        </a>
+        <p>Building the web, one responsive layout at a time.</p>
+      </div>
+
+      <ul class="social-links" aria-label="Social media">
+        <li>
+          <a href="#" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M22 5.8a8.5 8.5 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3c-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.8A11.7 11.7 0 0 1 3.4 4.8a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5v.1a4.1 4.1 0 0 0 3.3 4 4.2 4.2 0 0 1-1.9.1 4.1 4.1 0 0 0 3.9 2.9A8.3 8.3 0 0 1 2 18.6a11.7 11.7 0 0 0 6.3 1.8c7.6 0 11.7-6.3 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.2z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.5-1.3.1-2.6 0 0 .8-.3 2.7 1a9.3 9.3 0 0 1 4.9 0c1.9-1.3 2.7-1 2.7-1 .6 1.3.2 2.3.1 2.6a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .3.3.6.9.6 1.8v2.7c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 5.9V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="Dribbble">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.6 4.6a8.4 8.4 0 0 1 1.9 5.2c-.3 0-3-.6-5.7-.3a16 16 0 0 0-.6-1.4c3-1.2 4.2-3 4.4-3.5zM12 3.5c2 0 3.9.8 5.3 2-.2.3-1.3 2-4.2 3a26 26 0 0 0-3-4.7c.6-.2 1.2-.3 1.9-.3zM8.3 4.4a31 31 0 0 1 3 4.6 19 19 0 0 1-7.5 1A8.5 8.5 0 0 1 8.3 4.4zM3.5 12v-.3c.5 0 4.6.1 8.6-1.1.2.5.5 1 .7 1.4-3.3 1-5.6 3.6-6.6 5A8.4 8.4 0 0 1 3.5 12zm4 6.7c.6-1.3 2.6-3.6 5.8-4.7a26 26 0 0 1 1.4 5.6 8.4 8.4 0 0 1-7.2-.9zm8.7 0a27 27 0 0 0-1.2-5c2.3-.3 4.4.3 4.6.4a8.5 8.5 0 0 1-3.4 4.6z"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 ElevateLabs · Built with pure HTML5 &amp; CSS3.</p>
+    </div>
+  </footer>
+</body>
+</html>
